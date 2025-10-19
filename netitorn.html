@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NETITORN Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #10001f, #2a004f);
+      color: white;
+      text-align: center;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      padding-top: 60px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin: 0;
+      animation: fadeDown 1s ease;
+    }
+
+    h2 {
+      margin-top: 0.5rem;
+      font-weight: 400;
+      color: #c3a6ff;
+      animation: fadeDown 1.2s ease;
+    }
+
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-top: 20px;
+      border: 3px solid #c3a6ff;
+      box-shadow: 0 0 15px rgba(195, 166, 255, 0.5);
+      animation: fadeDown 1.3s ease;
+    }
+
+    section {
+      margin: 2rem auto;
+      width: 90%;
+      max-width: 600px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1.5rem;
+      border-radius: 1rem;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      animation: fadeUp 1s ease;
+    }
+
+    h3 {
+      border-bottom: 2px solid #a46bff;
+      display: inline-block;
+      padding-bottom: 0.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #3b006b;
+      padding: 0.5rem 1rem;
+      margin: 0.25rem;
+      border-radius: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .contact a {
+      color: #c3a6ff;
+      text-decoration: none;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(16, 0, 31, 0.9);
+      padding: 0.75rem 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #c3a6ff;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>NETITORN</h1>
+    <h2>STUDENT</h2>
+    <img src="BTNON-380.jpg" alt="Profile Picture" class="profile-pic" />
+  </header>
+
+  <section id="about" class="about">
+    <h3>About Me</h3>
+    <p>A student who dream to be in Faculty Of Science , Computer Science , </p>
+    <p>King Mongkut's Institute of Technology Ladkrabang.</p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h3>Skills</h3>
+  <p>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>DRUMS</span>
+    <span>SPORTS</span>
+  </p>
+  </section>
+
+  <section id="education" class="education">
+    <h3>Education</h3>
+    <p>Assumption College Ubon Ratchathani</p>
+    <p>Math-Science Programs</p>
+    <p>GPAX = 3.56</p>
+  </section>
+
+  <section id="projects" class="projects">
+    <h3>Projects</h3>
+    <p>Micro:bit Coding</p>
+    <p>Portfolio Webside</p>
+    <a href="https://drive.google.com/drive/folders/1D8c7sbZ3-ycszdpJip3m03O5HrtiHMOy?usp=sharing">Click Here For More Photos</a>
+  </section>
+
+  <section id="contact" class="contact">
+    <h3>Contact</h3>
+    <p><a>Naynakawatjana@gmail.com</a></p>
+  </section>
+</body>
+</html>

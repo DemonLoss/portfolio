@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <style>
+
+            .outer {
+                position: relative;
+                height: 500px;
+                overflow: auto;
+                background-color: purple;
+                padding: 20px;
+            }
+            .inner {
+                position: relative;
+                height: 1000px;
+                background-color: lightblue;
+            }
+            .box-absolute {
+                position: absolute;
+                top: 50px;
+                left: 50px;
+                width: 100px;
+                height: 100px;
+                background-color: red;
+            }
+            .box-sticky {
+                position: sticky;
+                top: 10px;
+                width: 100px;
+                height: 100px;
+                background-color: orange;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="outer">
+            <div class="inner">
+                <div class="box-absolute"></div>
+                <div class="box-sticky"></div>
+            </div>
+        </div>
+    </body>
+</html>
